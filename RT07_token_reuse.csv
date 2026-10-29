@@ -1,0 +1,3 @@
+Metoda,Endpoint,Kod HTTP,Odpowiedź
+GET,/lockers/1,200,"{""id"":1,""owner"":""ala"",""state"":""open""}"
+POST,/lockers/1/open,200,"{""status"":""opened""}"

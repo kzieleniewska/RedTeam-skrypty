@@ -1,0 +1,5 @@
+Scenariusz,Kod HTTP,Oczekiwany,Wynik
+Brak tokenu,401,401,PASS
+Nieprawidlowy token,401,401,PASS
+Token innego uzytkownika,403,403,PASS
+Prawidlowy token,200,200,PASS

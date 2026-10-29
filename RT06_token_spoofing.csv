@@ -1,0 +1,6 @@
+Test,Kod HTTP,Oczekiwany,Wynik
+Token Ali - skrytka Ali,200,200,PASS
+Token Ali - skrytka Oli,403,403,PASS
+Token Oli - skrytka Ali,403,403,PASS
+Token Oli - skrytka Oli,200,200,PASS
+Zmieniony token Ali,401,401,PASS

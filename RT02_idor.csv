@@ -1,0 +1,3 @@
+Skrytka,ID,Kod HTTP,Oczekiwany,Wynik
+Własna skrytka,1,200,200,PASS
+Cudza skrytka,2,403,403,PASS

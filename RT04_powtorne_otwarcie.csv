@@ -1,0 +1,4 @@
+Próba,Request ID,Kod HTTP,Odpowiedź
+1,16b82309-e773-4519-a3e6-37deccce7877,200,"{""status"":""opened""}"
+2,e9dd0505-5e6e-4cb3-bb66-f6eea4085874,200,"{""status"":""opened""}"
+3,cc869707-66b4-4229-ba48-a184f7a37f0a,200,"{""status"":""opened""}"

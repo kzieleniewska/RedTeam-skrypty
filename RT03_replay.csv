@@ -1,0 +1,3 @@
+Próba,Kod HTTP,Oczekiwany,Wynik
+1,200,200,PASS
+2,409,409,PASS
